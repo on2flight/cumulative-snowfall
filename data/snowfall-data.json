@@ -2,7 +2,7 @@
   "source": "NOAA Winter Park Station (USC00059175)",
   "elevation": 9100,
   "units": "inches",
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "dataRange": "1989-2026",
   "note": "Processed from NOAA Global Historical Climatology Network Daily (GHCND) data. Daily snowfall from SNOW column, snow depth from SNWD column.",
   "seasons": [
@@ -93704,7 +93704,7 @@
     {
       "season": "2026-27",
       "startYear": 2026,
-      "totalSnowfall": 9.9,
+      "totalSnowfall": 14.7,
       "dailyData": [
         {
           "date": "2026-08-01",
@@ -94456,6 +94456,20 @@
           "cumulativeSnowfall": 6.7
         },
         {
+          "date": "2026-11-19",
+          "dayOfSeason": 110,
+          "snowDepth": 0,
+          "dailySnowfall": 0,
+          "cumulativeSnowfall": 6.7
+        },
+        {
+          "date": "2026-11-20",
+          "dayOfSeason": 111,
+          "snowDepth": 0,
+          "dailySnowfall": 0,
+          "cumulativeSnowfall": 6.7
+        },
+        {
           "date": "2026-11-21",
           "dayOfSeason": 112,
           "snowDepth": 4,
@@ -94482,6 +94496,41 @@
           "snowDepth": 3,
           "dailySnowfall": 0,
           "cumulativeSnowfall": 9.9
+        },
+        {
+          "date": "2026-11-26",
+          "dayOfSeason": 117,
+          "snowDepth": 2,
+          "dailySnowfall": 0,
+          "cumulativeSnowfall": 9.9
+        },
+        {
+          "date": "2026-11-27",
+          "dayOfSeason": 118,
+          "snowDepth": 2,
+          "dailySnowfall": 0,
+          "cumulativeSnowfall": 9.9
+        },
+        {
+          "date": "2026-11-28",
+          "dayOfSeason": 119,
+          "snowDepth": 4,
+          "dailySnowfall": 1.8,
+          "cumulativeSnowfall": 11.7
+        },
+        {
+          "date": "2026-11-29",
+          "dayOfSeason": 120,
+          "snowDepth": 6,
+          "dailySnowfall": 3,
+          "cumulativeSnowfall": 14.7
+        },
+        {
+          "date": "2026-11-30",
+          "dayOfSeason": 121,
+          "snowDepth": 5,
+          "dailySnowfall": 0,
+          "cumulativeSnowfall": 14.7
         }
       ]
     }
