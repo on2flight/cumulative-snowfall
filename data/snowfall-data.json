@@ -2,7 +2,7 @@
   "source": "NOAA Winter Park Station (USC00059175)",
   "elevation": 9100,
   "units": "inches",
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-14",
   "dataRange": "1989-2026",
   "note": "Processed from NOAA Global Historical Climatology Network Daily (GHCND) data. Daily snowfall from SNOW column, snow depth from SNWD column.",
   "seasons": [
@@ -93704,7 +93704,7 @@
     {
       "season": "2026-27",
       "startYear": 2026,
-      "totalSnowfall": 27.9,
+      "totalSnowfall": 29.9,
       "dailyData": [
         {
           "date": "2026-08-01",
@@ -94456,6 +94456,20 @@
           "cumulativeSnowfall": 6.7
         },
         {
+          "date": "2026-11-19",
+          "dayOfSeason": 110,
+          "snowDepth": 0,
+          "dailySnowfall": 0,
+          "cumulativeSnowfall": 6.7
+        },
+        {
+          "date": "2026-11-20",
+          "dayOfSeason": 111,
+          "snowDepth": 0,
+          "dailySnowfall": 0,
+          "cumulativeSnowfall": 6.7
+        },
+        {
           "date": "2026-11-21",
           "dayOfSeason": 112,
           "snowDepth": 4,
@@ -94577,9 +94591,16 @@
         {
           "date": "2026-12-09",
           "dayOfSeason": 130,
-          "snowDepth": 0,
-          "dailySnowfall": 0,
-          "cumulativeSnowfall": 27.9
+          "snowDepth": 13,
+          "dailySnowfall": 1,
+          "cumulativeSnowfall": 28.9
+        },
+        {
+          "date": "2026-12-10",
+          "dayOfSeason": 131,
+          "snowDepth": 13,
+          "dailySnowfall": 1,
+          "cumulativeSnowfall": 29.9
         }
       ]
     }
